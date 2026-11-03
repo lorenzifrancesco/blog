@@ -1,7 +1,7 @@
 ---
 title: "Some interesting bibliography in physics"
 date: 2023-10-30
-draft: false
+draft: true
 ---
 
 Here I collect some interesting bibliography in physics, that I have read or I am reading in this moment.

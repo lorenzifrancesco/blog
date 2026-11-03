@@ -7,15 +7,14 @@ draft: false
 <div class="profile-block">
   <div class="profile-copy">
     <h3>Francesco Lorenzi</h3>
-    <p>Postdoctoral researcher<br>
-    Department of Information Engineering<br>
+    <p>Ph.D. in Physics<br>
     University of Padova</p>
     <ul>
       <li>Padova, Italy</li>
-      <li><a href="mailto:francesco.lorenzi.2@phd.unipd.it">Email</a></li>
+      <li><a href="mailto:francesco.lorenzi98@gmail.com">Email</a></li>
       <li><a href="https://github.com/lorenzifrancesco">GitHub</a></li>
       <li><a href="https://scholar.google.it/citations?user=zZfA3VcAAAAJ&hl=en&oi=ao">Google Scholar</a></li>
-      <li><a href="/docs/academic_cv_lorenzi.pdf">CV</a>, September 2026</li>
+      <li><a href="/docs/academic_cv_lorenzi.pdf">CV</a>, November 2026</li>
     </ul>
   </div>
   <img src="/images/email.jpg" alt="Francesco Lorenzi" class="profile-photo">
@@ -25,10 +24,10 @@ I did my Ph.D. in Physics, completed in March 2026. During the Ph.D. I worked on
 
 ### Academic experience and education
 
-- **Postdoctoral researcher**, Department of Information Engineering, University of Padova. Current work on photonics, electromagnetics, nonlinear wave propagation, and realistic simulations for optical communications.
+- **Postdoctoral researcher**, Department of Information Engineering, University of Padova, October 2025 – September 2026. Work on photonics, electromagnetics, nonlinear wave propagation, and realistic simulations for optical communications.
 - **Ph.D. in Physics**, University of Padova, completed in March 2026. Thesis: *Nonlinear physics of ultracold quantum gases and optical fields in media*.
 - **M.Sc. thesis**, *Nonlinear noise in WDM systems: study of classical and quantum channel interaction and capacity*, September 2022. [PDF](/docs/Lorenzi_NLIN_BW.pdf).
-- **B.Sc. thesis**, *Dispersione cromatica e non linearita in fibra ottica, un'analisi simulativa*. [PDF](/docs/tesina.pdf).
+- **B.Sc. thesis**, *Dispersione cromatica e non linearità in fibra ottica, un'analisi simulativa*. [PDF](/docs/tesina.pdf).
 
 ### Other interests
 

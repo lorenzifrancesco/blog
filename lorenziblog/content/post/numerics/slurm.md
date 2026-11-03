@@ -290,11 +290,11 @@ On the runner, we have in ```/var/log/slurmd.log```
 ```
 
 ## Useful resources for SLURM management
-- [SLURM cheatsheet](https://www.carc.usc.edu/user-information/user-guides/hpc-basics/slurm-cheatsheet)
-- [SLURM config file generator](https://slurm.schedmd.com/configurator.html)
+- [SLURM cheatsheet](https://www.carc.usc.edu/user-guides/hpc-systems/using-our-hpc-systems/slurm-cheatsheet)
+- [SLURM config file generator](https://web.archive.org/web/20250108211207/https://slurm.schedmd.com/configurator.html)
 - [SLURM official debug guide](https://slurm.schedmd.com/troubleshoot.html)
 ### Other installation guides 
  - [@DISI_computational_pharmacology](https://wiki.docking.org/index.php/Slurm_Installation_Guide)
  - [@niflheim](https://wiki.fysik.dtu.dk/Niflheim_system/Slurm_installation/)
 ### Slides
-- [Utah uni](https://linuxclustersinstitute.org/wp-content/uploads/2021/08/9-Slurm.pdf)
+- [Utah uni](https://web.archive.org/web/20241214124318/https://linuxclustersinstitute.org/wp-content/uploads/2021/08/9-Slurm.pdf)

@@ -1,12 +1,13 @@
 ---
 title: "Pics"
+draft: true
 ---
 
-I collected quite a few visualizations, scientific and non scientific, across the years. These figures are a playful subset patchwork of them, collected and arranged just for fun.
+I collected quite a few visualizations, scientific and non-scientific, across the years. These figures are a playful subset patchwork of them, collected and arranged just for fun.
 
 {{< figure src="/images/pics/chelsea_shape_propagation.gif" caption="Diffractive propagation of a cat." >}}
 
-{{< figure src="/images/pics/Fantasmi_MALEVOLI_tran.png" caption="This is what is means to have race conditions in Julia. Every point there corresponds to a full 3D Gross-Pitaevskii solution, taking minutes. What an adventure to have to manage these ghosts!" >}}
+{{< figure src="/images/pics/Fantasmi_MALEVOLI_tran.png" caption="This is what it means to have race conditions in Julia. Every point there corresponds to a full 3D Gross-Pitaevskii solution, taking minutes. What an adventure to have to manage these ghosts!" >}}
 
 {{< figure src="/images/pics/flatness_8.png" caption="When everything goes well, the Raman pump optimizer in the fiber makes the output power across the modes very flat. Thanks Gianluca!" >}}
 
@@ -16,7 +17,7 @@ I collected quite a few visualizations, scientific and non scientific, across th
 
 {{< figure src="/images/pics/frame_0012.png" caption="See above." >}}
 
-{{< figure src="/images/pics/gain_matrix_narrow.png" caption="When you have a lot of transmission channels over the fiber the Raman coupling between them may look bizzarre." >}}
+{{< figure src="/images/pics/gain_matrix_narrow.png" caption="When you have a lot of transmission channels over the fiber the Raman coupling between them may look bizarre." >}}
 
 {{< figure src="/images/pics/greensum_magnitude.png" caption="A sort of spectral function for the microwave waveguide. Spectral parameter is the complex propagation vector.">}}
 
@@ -24,7 +25,7 @@ I collected quite a few visualizations, scientific and non scientific, across th
 
 {{< figure src="/images/pics/ho_motion_heatmap_naive.png" caption="Naive translation of a ground state of a quartic oscillator. This excites a lot of modes." >}}
 
-{{< figure src="/images/pics/ho_motion_heatmap_sta.png" caption="If using the quadratic inverse STA design, we get much less excitation! Long life the STA!">}}
+{{< figure src="/images/pics/ho_motion_heatmap_sta.png" caption="If using the quadratic inverse STA design, we get much less excitation! Long live the STA!">}}
 
 {{< figure src="/images/pics/idx-4_heatmap_3d.gif" caption="3D Gross-Pitaevskii in a trap has a lot of losses sometimes." >}}
 
@@ -58,6 +59,6 @@ I collected quite a few visualizations, scientific and non scientific, across th
 
 {{< figure src="/images/pics/spot_array_propagation.gif" caption="Are dots more 'scientific' than cats?" >}}
 
-{{< figure src="/images/pics/sympl_qdot_vs_t.png" caption="Everything is an harmonic oscillator if you study it hard enough. But what does a harmonic oscillator do in relativistic regime?! Calm down!" >}}
+{{< figure src="/images/pics/sympl_qdot_vs_t.png" caption="Everything is a harmonic oscillator if you study it hard enough. But what does a harmonic oscillator do in relativistic regime?! Calm down!" >}}
 
-{{< figure src="/images/pics/volterra_h2.png" caption="Second order kernel in the Volterra series. What a strance familiar shape..." >}}
+{{< figure src="/images/pics/volterra_h2.png" caption="Second order kernel in the Volterra series. What a strangely familiar shape..." >}}

@@ -1,7 +1,7 @@
 ---
 title: "Conformal mapping and Helmholtz equation"
 date: 2024-08-31
-draft: false
+draft: true
 tags: 
 - Photonics and electromagnetics
 ---

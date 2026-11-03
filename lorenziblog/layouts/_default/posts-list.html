@@ -15,7 +15,19 @@
     <h2>Science</h2>
     <ul>
       {{ range $posts }}
-        {{ if not (hasPrefix .File.Dir "post/misc/") }}
+        {{ if not (or (hasPrefix .File.Dir "post/misc/") (hasPrefix .File.Dir "post/numerics/")) }}
+        <li>
+          <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        </li>
+        {{ end }}
+      {{ end }}
+    </ul>
+
+    <h2>Programming</h2>
+    <ul>
+      {{ range $posts }}
+        {{ if hasPrefix .File.Dir "post/numerics/" }}
         <li>
           <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
           <a href="{{ .RelPermalink }}">{{ .Title }}</a>
