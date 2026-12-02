@@ -1,5 +1,6 @@
 ---
 title: "Bio"
+description: "Academic biography of Francesco Lorenzi, physicist: Ph.D. in Physics at the University of Padova, postdoctoral research in photonics and nonlinear optics, CV."
 date: 2026-06-29
 draft: false
 ---
@@ -12,12 +13,13 @@ draft: false
     <ul>
       <li>Padova, Italy</li>
       <li><a href="mailto:francesco.lorenzi98@gmail.com">Email</a></li>
+      <li><a href="https://orcid.org/0000-0001-8258-801X">ORCID</a></li>
       <li><a href="https://github.com/lorenzifrancesco">GitHub</a></li>
       <li><a href="https://scholar.google.it/citations?user=zZfA3VcAAAAJ&hl=en&oi=ao">Google Scholar</a></li>
       <li><a href="/docs/academic_cv_lorenzi.pdf">CV</a>, November 2026</li>
     </ul>
   </div>
-  <img src="/images/email.jpg" alt="Francesco Lorenzi" class="profile-photo">
+  <img src="/images/profile.jpg" alt="Portrait photograph of Francesco Lorenzi, theoretical physicist" class="profile-photo" width="600" height="600">
 </div>
 
 I did my Ph.D. in Physics, completed in March 2026. During the Ph.D. I worked on matter-wave solitons, nonlinear phenomena in Bose-Einstein condensates such as Josephson oscillations, and quantum scattering theory for ultracold atomic collisions.

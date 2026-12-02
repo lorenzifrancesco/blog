@@ -1,5 +1,6 @@
 ---
 title: "Research"
+description: "Research and publications of physicist Francesco Lorenzi: photonics and electromagnetics, nonlinear optics and solitons, optical communications, ultracold quantum gases."
 date: 2026-06-29
 draft: false
 ---

@@ -234,6 +234,7 @@ samp {
 .profile-photo {
   width: 160px;
   max-width: 100%;
+  height: auto;
   border-radius: 4px;
 }
 
@@ -361,4 +362,14 @@ samp {
   .poster-gallery {
     grid-template-columns: 1fr;
   }
+}
+
+.profile-copy h1.profile-name {
+  font-size: 1.6rem;
+  margin-bottom: 0.25rem;
+}
+
+.profile-copy p.profile-role {
+  margin-top: 0;
+  color: var(--secondary);
 }

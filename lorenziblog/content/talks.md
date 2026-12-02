@@ -1,10 +1,16 @@
 ---
 title: "Talks and seminars"
+description: "Conference talks, posters and seminars by physicist Francesco Lorenzi, with slides in PDF."
 date: 2026-06-29
 draft: false
 ---
 
 ### Presentations at conferences and workshops
+
+<figure class="research-figure">
+  <img src="/images/talks/icop2026-hack-your-research.jpg" alt="Francesco Lorenzi showing a demo on a laptop at the Hack Your Research session of ICOP 2026">
+  <figcaption>Demo "Pocket calculators in the terminal" at the Hack Your Research session, ICOP 2026, L'Aquila, 15 June 2026.</figcaption>
+</figure>
 
 - [RiNEm 2026](/docs/rinem2026-slow-light.pdf), XXVI Riunione Nazionale di Elettromagnetismo, L'Aquila, Italy, 6-9 September 2026, presentation on *Beer-Lambert absorption enhancement in structural and material slow light*.
 - [RiNEm 2026](/docs/rinem2026-nonlocal.pdf), XXVI Riunione Nazionale di Elettromagnetismo, L'Aquila, Italy, 6-9 September 2026, presentation on *Dimensional reduction for paraxial beams with thermally mediated nonlocal nonlinearity*.

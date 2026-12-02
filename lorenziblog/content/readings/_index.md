@@ -1,5 +1,6 @@
 ---
 title: "Readings"
+description: "Books and essays on physics, mathematics and science recommended by physicist Francesco Lorenzi."
 date: 2023-10-30
 draft: false
 ---

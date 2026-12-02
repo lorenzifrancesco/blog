@@ -2,6 +2,7 @@ baseURL = "https://lorenzifrancesco.github.io"
 languageCode = "en-us"
 title = "Francesco Lorenzi"
 theme = "papermod"
+enableRobotsTXT = true
 
 # Enable this for better debugging
 # disableKinds = ["taxonomy", "taxonomyTerm"]
@@ -21,6 +22,25 @@ theme = "papermod"
   ShowToc=false
   social =true
   mainSections = []
+  description = "Francesco Lorenzi, theoretical physicist (Ph.D., University of Padova): nonlinear waves and solitons, photonics and electromagnetics, optical communications, ultracold quantum gases."
+  images = ["images/profile.jpg"]
+
+[params.schema]
+  publisherType = "Person"
+
+# Used by layouts/partials/templates/schema_json.html (ProfilePage JSON-LD on the homepage)
+[params.person]
+  jobTitle = "Theoretical physicist"
+  description = "Physicist working on nonlinear waves in photonic and quantum systems, Ph.D. in Physics from the University of Padova."
+  image = "images/profile.jpg"
+  email = "francesco.lorenzi98@gmail.com"
+  orcid = "0000-0001-8258-801X"
+  knowsAbout = ["Nonlinear optics", "Solitons", "Photonics", "Electromagnetics", "Optical communications", "Bose-Einstein condensates", "Ultracold quantum gases"]
+  sameAs = [
+    "https://orcid.org/0000-0001-8258-801X",
+    "https://scholar.google.it/citations?user=zZfA3VcAAAAJ",
+    "https://github.com/lorenzifrancesco",
+  ]
   
 [params.assets]
   css = ["css/extended/custom.css"]
