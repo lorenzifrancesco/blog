@@ -8,7 +8,7 @@ draft: false
 ### Presentations at conferences and workshops
 
 <figure class="research-figure">
-  <img src="/images/talks/icop2026-hack-your-research.jpg" alt="Francesco Lorenzi presenting a laptop demo to attendees at the Hack Your Research session of ICOP 2026">
+  <img src="/images/talks/icop2026-hack-your-research-frontal.jpg" alt="Francesco Lorenzi presenting a laptop demo to attendees at the Hack Your Research session of ICOP 2026">
   <figcaption>Demo "Pocket calculators in the terminal" at the Hack Your Research session, ICOP 2026, L'Aquila, 15 June 2026.</figcaption>
 </figure>
 
